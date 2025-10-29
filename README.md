@@ -1,0 +1,1 @@
+This project is a simple and responsive portfolio webpage built using HTML and CSS. It showcases personal information, skills, projects, and contact details in a clean and visually appealing layout. The design focuses on simplicity and easy navigation. This project is a great starting point for anyone learning front-end web development or building their own online portfolio.
